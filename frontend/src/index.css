@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/InterVariable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", Arial, sans-serif;
+  --color-brand: #b8f36b;
+  --color-brand-hover: #a8e65c;
+  --color-background: #0b1118;
+  --color-surface: #121c26;
+  --color-surface-raised: #192632;
+  --color-text-primary: #f3f6f4;
+  --color-text-muted: #98a6b3;
+  --color-text-subtle: #8493a1;
+  --color-border: #293744;
+  --color-success: #7edb9a;
+  --color-error: #f17c7c;
+  --color-warning: #f2c66d;
+  --radius-control: 8px;
+  --radius-card: 12px;
+}
+
+:root {
+  font-family: var(--font-sans);
+  color: var(--color-text-primary);
+  background: var(--color-background);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+::selection {
+  color: var(--color-background);
+  background: var(--color-brand);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 3px;
+}
+
+input:-webkit-autofill {
+  -webkit-text-fill-color: var(--color-text-primary);
+  -webkit-box-shadow: 0 0 0 1000px var(--color-surface-raised) inset;
+  caret-color: var(--color-text-primary);
+}
